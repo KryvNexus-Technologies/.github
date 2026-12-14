@@ -1,3 +1,8 @@
+<img width="1600" height="1600" alt="WhatsApp Image 2026-12-15 at 12 45 17 AM" src="https://github.com/user-attachments/assets/57214591-85a7-4435-be71-9d154e6e1344" />
+
+
+
+
 <div align="center">
 
 # Kryv-Nexus Technologies
