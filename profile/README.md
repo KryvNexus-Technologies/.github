@@ -6,7 +6,7 @@
 
 ### Privacy-first software, built independently.
 
-**Founded by Emmad Safdar | Co-led by Emmad Safdar + Vineeta Arya | Rawalpindi, Pakistan**
+**Founded by Emmad Safdar | Co-led by Emmad Safdar + Vineeta Arya | Pakistan, India**
 
 > Two teen builders from Pakistan and India proving innovation doesn't stop at borders.
 
@@ -14,7 +14,7 @@
 
 ---
 
-Kryv-Nexus Technologies is an independent software studio founded in October 2026, based in Rawalpindi, Pakistan.
+Kryv-Nexus Technologies is an independent software studio founded in October 2026, based in Pakistan.
 We build privacy-first, user-owned software across VPN, operating systems, and local tools.
 **Principles:** No telemetry · No ads · No spying · Local-first · Offline-first · Open-source
 
