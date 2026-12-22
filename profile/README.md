@@ -1,4 +1,4 @@
-<img width="1600" height="1600" alt="WhatsApp Image 2026-12-15 at 12 45 17 AM" src="https://github.com/user-attachments/assets/e5f09fda-7ab5-4c3b-b0bc-005eb8d953a0" />
+<img width="120" height="120" alt="Kryv-Nexus logo" src="https://github.com/user-attachments/assets/e5f09fda-7ab5-4c3b-b0bc-005eb8d953a0" />
 
 <div align="center">
 
@@ -6,7 +6,8 @@
 
 ### Privacy-first software, built independently.
 
-Founded by Emmad Safdar | Co-led by Emmad Safdar + Vineeta Arya | Rawalpindi, Pakistan
+**Founded by Emmad Safdar | Co-led by Emmad Safdar + Vineeta Arya | Rawalpindi, Pakistan**
+
 > Two teen builders from Pakistan and India proving innovation doesn't stop at borders.
 
 </div>
@@ -15,34 +16,44 @@ Founded by Emmad Safdar | Co-led by Emmad Safdar + Vineeta Arya | Rawalpindi, Pa
 
 Kryv-Nexus Technologies is an independent software studio founded in October 2026, based in Rawalpindi, Pakistan.
 We build privacy-first, user-owned software across VPN, operating systems, and local tools.
-Principles: No telemetry, no ads, no spying. Local-first, offline-first, open-source.
+**Principles:** No telemetry · No ads · No spying · Local-first · Offline-first · Open-source
+
+---
 
 ## Team
 
-**Emmad Safdar — Founder & Co-Lead — Pakistan**
-Bold engineering, bottom layer. Owns: Krynara-OS Core (bootloader, kernel, Buildroot), Gateway / Core, Firewall.
-GitHub: [@emmadleo9](https://github.com/emmadleo9)
+<table>
+  <tr>
+    <td><b>Emmad Safdar</b></td>
+    <td>Founder &amp; Co-Lead · Pakistan</td>
+    <td>Bold engineering, bottom layer. Owns: Krynara-OS Core (bootloader, kernel, Buildroot), Gateway / Core, Firewall.</td>
+    <td><a href="https://github.com/emmadleo9">@emmadleo9</a></td>
+  </tr>
+  <tr>
+    <td><b>Vineeta Arya</b></td>
+    <td>Co-Lead · India</td>
+    <td>Art + Design + Upper Layer. Owns: Upper Layer apps, design system, preinstall research, UX. Joined Dec 2026.</td>
+    <td>Co-Lead</td>
+  </tr>
+</table>
 
-**Vineeta Arya — Co-Lead — India**
-Art + Design + Upper Layer. Owns: Upper Layer apps, design system, preinstall research, UX.
-Joined Dec 2026.
+---
 
 ## Flagship Projects
 
 ### Krynara-OS — IN DEVELOPMENT — FEATURED
-Personal privacy-first operating system. Runs on ANY device, even old weak devices: 2GB RAM / 16GB storage.
-Built-in VPN, built-in firewall=on by default, no telemetry.
+Personal privacy-first operating system. Runs on ANY device, even old weak devices: 2GB RAM / 16GB storage. Built-in VPN, built-in firewall on by default, no telemetry.
 
-Status:
-✅ Step 0: Folder + README
-✅ Step 1: Bootloader DONE + TESTED — GRUB2, dual UEFI + BIOS, 3 entries: Normal / Recovery / Verbose-Debug, UUID search, QEMU BIOS PASS + UEFI PASS
-⏳ Step 2: Kernel — NEXT
-⏳ Step 3: Buildroot
-⏳ Step 4: Integration + QEMU full boot
+| Step | Status | Details |
+|------|--------|---------|
+| 0: Folder + README | ✅ DONE | |
+| 1: Bootloader | ✅ DONE + TESTED | GRUB2, dual UEFI + BIOS, 3 entries (Normal / Recovery / Verbose-Debug), UUID search, QEMU BIOS PASS + UEFI PASS |
+| 2: Kernel | ⏳ NEXT | |
+| 3: Buildroot | ⏳ | |
+| 4: Integration + QEMU full boot | ⏳ | |
 
 ### Kryvnox VPN — IN DEVELOPMENT
-Privacy-first VPN client built with Flutter, Kotlin, and Go on sing-box and WireGuard, with kill switch, split tunneling, and multi-hop.
-Experimental Flutter client, ARMv7 / ARM64 builds.
+Privacy-first VPN client built with Flutter, Kotlin, and Go on sing-box and WireGuard, with kill switch, split tunneling, and multi-hop. Experimental Flutter client, ARMv7 / ARM64 builds.
 
 ### KryvCord — IN DEVELOPMENT
 Communication platform built under Kryv-Nexus Technologies, focused on privacy and user control.
@@ -56,9 +67,11 @@ Does VPN alone protect identity? Research on DNS leaks, fingerprinting, voluntee
 ### Demo v4.0.1.16 — LIVE DEMO
 Preview of Krynara-OS: /console, /gateway, /core, Telegram-clone. Prototype, not the OS yet.
 
+---
+
 ## Tech Stack
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
@@ -78,12 +91,16 @@ Preview of Krynara-OS: /console, /gateway, /core, Telegram-clone. Prototype, not
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
 </p>
 
+---
+
 ## Links
 
-- Website / Portfolio: https://kryvnexus-technologies.github.io
-- GitHub Org: https://github.com/KryvNexus-Technologies
-- Founder GitHub: https://github.com/emmadleo9
+- **Website / Portfolio:** https://kryvnexus-technologies.github.io
+- **GitHub Org:** https://github.com/KryvNexus-Technologies
+- **Founder GitHub:** https://github.com/emmadleo9
 
 ---
 
-© 2026 Kryv-Nexus Technologies. Built by Emmad Safdar + Vineeta Arya.
+<footer align="center" style="color:#4ade80">
+  © 2026 Kryv-Nexus Technologies. Built by Emmad Safdar + Vineeta Arya.
+</footer>
