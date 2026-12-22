@@ -1,4 +1,6 @@
+<div align="center">
 <img width="120" height="120" alt="Kryv-Nexus logo" src="https://github.com/user-attachments/assets/e5f09fda-7ab5-4c3b-b0bc-005eb8d953a0" />
+</div>
 
 <div align="center">
 
